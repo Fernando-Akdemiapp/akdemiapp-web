@@ -1,0 +1,112 @@
+{
+  "titulo": "Términos de Servicio",
+  "descripcion": "Las condiciones para usar AKDEMIApp: planes, pagos, datos de tus alumnos, cancelación y responsabilidades.",
+  "intro": "Contrato de uso de AKDEMIApp entre ProcesOptimo, que opera la plataforma, y la academia que se suscribe. Está escrito para la persona que la contrata en nombre de su academia.",
+  "secciones": [
+    {
+      "id": "partes",
+      "titulo": "Quiénes somos y a quién aplican",
+      "html": "<p>ProcesOptimo opera AKDEMIApp desde la República de Panamá.</p><p>Al usar la plataforma aceptas estos términos en nombre de tu academia, y declaras que puedes hacerlo. Los alumnos, las familias y los profesores la usan por invitación de su academia y también deben respetar las reglas de uso.</p>"
+    },
+    {
+      "id": "servicio",
+      "titulo": "Qué incluye",
+      "html": "<p>AKDEMIApp te ayuda a manejar alumnos, clases, asistencia, cobros, facturas, comunicaciones y otras tareas. Las funciones y los límites dependen de tu plan y de los extras que contrates. Los vigentes están en la <a href=\"/#pricing\">página de precios</a>.</p>"
+    },
+    {
+      "id": "cuenta",
+      "titulo": "Tu cuenta",
+      "html": "<ul><li>Los datos que nos das deben ser correctos y estar al día.</li><li>Cada persona debe usar su propio acceso. No compartas contraseñas ni PIN.</li><li>Tú decides qué permisos tiene cada persona de tu equipo y respondes por lo que haga con ellos.</li><li>Si crees que alguien entró sin permiso, avísanos de inmediato a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a>.</li></ul>"
+    },
+    {
+      "id": "prueba",
+      "titulo": "Prueba y plan Gratuito",
+      "html": "<p>La prueba dura 14 días y no pide tarjeta. Al terminar, puedes contratar un plan de pago. Si prefieres el plan Gratuito y sus límites, pídelo a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a>.</p>"
+    },
+    {
+      "id": "pagos",
+      "titulo": "Precios y pagos",
+      "html": "<ul><li>Los precios están en dólares de Estados Unidos, salvo que se indique otra moneda. Al pagar puede sumarse el impuesto que corresponda.</li><li>Los planes se pagan por adelantado, por mes o por año.</li><li>No hacemos cobros automáticos a tu tarjeta: tú haces cada renovación.</li><li>Los pagos por transferencia o Yappy se revisan antes de activarse.</li><li>Un cambio de precio no afecta el período que ya pagaste.</li></ul>"
+    },
+    {
+      "id": "atraso",
+      "titulo": "Si se vence tu plan",
+      "html": "<p>Tu panel te muestra cuándo se acerca la fecha. Después del vencimiento puedes tener unos días de gracia, según tu plan. Si no renuevas, podemos limitar o suspender el acceso hasta que te pongas al día.</p><p>Tus datos no se borran por un atraso.</p>"
+    },
+    {
+      "id": "cancelar",
+      "titulo": "Cancelación",
+      "html": "<p>No hay permanencia mínima. Puedes cancelar cuando quieras escribiendo a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a>.</p>"
+    },
+    {
+      "id": "datos",
+      "titulo": "Los datos de tu academia",
+      "html": "<p>Los datos que registras son tuyos o de tus alumnos, familias y personal. Tu academia es la responsable de esos datos; ProcesOptimo es el encargado y los trata por cuenta de ella, como explica la <a href=\"/privacidad\">Política de Privacidad</a>.</p><p>Como tu academia decide qué datos pide, te corresponde:</p><ul><li>informar a alumnos y familias, y tener su autorización;</li><li>tener la autorización de la madre, el padre o el representante de cada menor;</li><li>pedir una autorización previa y expresa para los datos de salud, y pedir sólo los que necesites;</li><li>usar el reconocimiento facial sólo con la autorización firmada y ofrecer siempre otra forma de registrar la asistencia;</li><li>atender los pedidos de ver, corregir o eliminar datos.</li></ul>"
+    },
+    {
+      "id": "encargo",
+      "titulo": "Lo que hacemos por encargo tuyo",
+      "html": "<p>Con los datos de tus alumnos, familias y personal, nos comprometemos a:</p><ul><li>seguir tus instrucciones y no usarlos para otros fines;</li><li>mantenerlos en reserva y protegerlos;</li><li>no venderlos ni cederlos a terceros ajenos al servicio;</li><li>ayudarte a responder los pedidos de las personas;</li><li>avisarte sin demora si un incidente afecta sus datos;</li><li>devolverlos o eliminarlos al terminar, según decidas, salvo lo que la ley obligue a conservar.</li></ul>"
+    },
+    {
+      "id": "uso",
+      "titulo": "Reglas de uso",
+      "html": "<p>No está permitido:</p><ul><li>usar la plataforma para algo ilegal o para engañar a otras personas;</li><li>subir contenido que no tienes derecho a usar;</li><li>enviar correos o mensajes masivos a quien no aceptó recibirlos;</li><li>intentar entrar a otra cuenta, copiar la plataforma o afectar su funcionamiento;</li><li>revender el acceso sin nuestro permiso por escrito.</li></ul>"
+    },
+    {
+      "id": "dinero",
+      "titulo": "Tus cobros, facturas e impuestos",
+      "html": "<p>AKDEMIApp te ayuda a registrar cobros y a emitir documentos. La relación con tus alumnos es tuya: tú fijas precios, reembolsos y condiciones.</p><ul><li>Revisa que montos, impuestos y datos fiscales sean correctos.</li><li>Las obligaciones con la autoridad tributaria son de tu academia, también cuando uses la factura electrónica.</li><li>AKDEMIApp no es un banco ni un asesor contable o legal.</li></ul>"
+    },
+    {
+      "id": "ia",
+      "titulo": "Inteligencia artificial",
+      "html": "<p>Las respuestas del asistente y los textos sugeridos pueden tener errores. Revísalos antes de usarlos y no tomes con ellos decisiones médicas, legales o que perjudiquen a una persona.</p>"
+    },
+    {
+      "id": "terceros",
+      "titulo": "Servicios de otras empresas",
+      "html": "<p>Algunas funciones dependen de otras empresas, como bancos, servicios de pago, correo, mapas, WhatsApp o facturación electrónica. Tienen sus propias condiciones, y una falla suya puede afectar esa función.</p>"
+    },
+    {
+      "id": "disponibilidad",
+      "titulo": "Disponibilidad y cambios",
+      "html": "<p>Trabajamos para que la plataforma esté disponible, pero no podemos prometer que nunca falle. Puede haber mantenimientos e interrupciones. También mejoramos, cambiamos o retiramos funciones.</p>"
+    },
+    {
+      "id": "propiedad",
+      "titulo": "Propiedad",
+      "html": "<p>La plataforma, su diseño y su marca son nuestros. Tu logo, tus textos, tus imágenes y tus datos siguen siendo tuyos; sólo nos permites usarlos para prestarte el servicio. No usaremos tu nombre o logo como referencia pública sin tu permiso.</p>"
+    },
+    {
+      "id": "incumplimiento",
+      "titulo": "Si tu academia incumple",
+      "html": "<p>Si alguien nos reclama porque tu academia incumplió estos términos o la ley, por ejemplo por registrar datos sin la autorización necesaria, tu academia responde por ese reclamo y sus costos. Esto no aplica a los daños que causemos nosotros.</p>"
+    },
+    {
+      "id": "responsabilidad",
+      "titulo": "Responsabilidad",
+      "html": "<p>Respondemos por prestar el servicio con cuidado. Hasta donde la ley lo permita, no respondemos por ganancias que dejes de recibir, por daños indirectos, por datos incorrectos que registre tu academia ni por fallas de otras empresas.</p><p>Hasta donde la ley lo permita, nuestra responsabilidad total se limita a lo que pagaste por AKDEMIApp en los últimos tres (3) meses.</p>"
+    },
+    {
+      "id": "terminar",
+      "titulo": "Suspensión o cierre",
+      "html": "<p>Podemos suspender una cuenta por uso indebido, falta de pago o riesgo para otras personas, avisando cuando sea posible.</p><p>Al cerrar tu cuenta decides si devolvemos o eliminamos tus datos, salvo los que la ley obligue a conservar.</p>"
+    },
+    {
+      "id": "cambios",
+      "titulo": "Cambios a estos términos",
+      "html": "<p>Publicaremos aquí cada nueva versión con su fecha.</p>"
+    },
+    {
+      "id": "ley",
+      "titulo": "Ley aplicable",
+      "html": "<p>Estos términos se rigen por las leyes de la República de Panamá. Primero buscaremos resolver cualquier desacuerdo de buena fe. Si no lo logramos, se someterá a los tribunales competentes de la República de Panamá.</p>"
+    },
+    {
+      "id": "contacto",
+      "titulo": "Contacto",
+      "html": "<p>Escríbenos a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a> o por WhatsApp al +507 6572-6078.</p>"
+    }
+  ]
+}

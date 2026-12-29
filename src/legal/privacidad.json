@@ -1,0 +1,87 @@
+{
+  "titulo": "Política de Privacidad",
+  "descripcion": "Qué datos trata AKDEMIApp, para qué los usa, con quién los comparte y cómo puedes pedir verlos, corregirlos o eliminarlos.",
+  "intro": "AKDEMIApp es una plataforma de gestión para academias operada por ProcesOptimo, en la República de Panamá. Aquí te explicamos qué datos tratamos, para qué se usan y qué puedes pedir sobre los tuyos.",
+  "secciones": [
+    {
+      "id": "quienes",
+      "titulo": "Quiénes somos",
+      "html": "<p>ProcesOptimo opera AKDEMIApp (akdemiapp.com, app.akdemiapp.com y app.akdemiapp.online). Para cualquier consulta sobre privacidad, escríbenos a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a>.</p>"
+    },
+    {
+      "id": "roles",
+      "titulo": "Quién decide sobre los datos",
+      "html": "<ul><li><strong>Datos de alumnos, familias y personal:</strong> cada academia es la responsable. Ella elige qué pide, para qué y quién lo ve. AKDEMIApp los trata por cuenta de ella.</li><li><strong>Datos de la academia como cliente nuestro, y de quien nos escribe:</strong> los responsables somos nosotros.</li></ul><p>Si eres alumno o familiar, lo más rápido es hablar primero con tu academia.</p>"
+    },
+    {
+      "id": "datos",
+      "titulo": "Qué datos tratamos",
+      "html": "<ul><li><strong>De la academia y su personal:</strong> nombre, documento de identidad, fecha de nacimiento, correo, teléfono, dirección, cargo, accesos, pagos de nómina, cuenta bancaria y datos de facturación. Si la academia los pide, también datos de salud de su personal.</li><li><strong>De los alumnos:</strong> nombre, fecha de nacimiento, foto, documento de identidad si se pide, contacto, dirección y su ubicación en el mapa, clases, asistencia, evaluaciones, contratos, firmas y documentos.</li><li><strong>De madres, padres y representantes:</strong> nombre, parentesco, contacto, firmas, pagos y comprobantes.</li><li><strong>De personas interesadas en una academia:</strong> nombre, contacto, lo que escriben en el formulario o mensaje y el seguimiento que hace la academia.</li><li><strong>De salud, si la academia los pide:</strong> tipo de sangre, alergias, condiciones médicas, estado de salud, seguro médico y contacto de emergencia.</li><li><strong>Del rostro, si la academia usa ese acceso:</strong> ver «Reconocimiento facial».</li><li><strong>De pagos:</strong> montos, fechas, forma de pago y comprobantes.</li><li><strong>Técnicos:</strong> inicio de sesión, dirección de internet, tipo de equipo, actividad dentro de la cuenta, si un correo se entregó o se abrió, y errores.</li></ul>"
+    },
+    {
+      "id": "usos",
+      "titulo": "Para qué los usamos",
+      "html": "<ul><li>Prestar el servicio: inscripciones, clases, asistencia, evaluaciones, cobros, facturas y recibos.</li><li>Enviar los avisos del servicio y los que la academia decide enviar.</li><li>Dar soporte, corregir fallas y proteger las cuentas.</li><li>Cobrar la suscripción y cumplir obligaciones legales.</li></ul><p>No vendemos datos personales ni los usamos para mostrar publicidad de terceros.</p>"
+    },
+    {
+      "id": "menores",
+      "titulo": "Menores de edad",
+      "html": "<p>Muchas academias tienen alumnos menores de edad. Sus datos los registra la academia, o su madre, padre o representante en el formulario de inscripción. En ese formulario, un adolescente puede inscribirse por su cuenta desde la edad que defina la academia.</p><ul><li>La academia debe tener la autorización de la madre, el padre o el representante para tratar los datos de un menor.</li><li>La autorización para usar el rostro de un menor debe firmarla su madre, padre o representante, no el menor.</li><li>La madre, el padre o el representante puede pedir ver, corregir o eliminar los datos del menor.</li></ul>"
+    },
+    {
+      "id": "salud",
+      "titulo": "Datos de salud",
+      "html": "<p>Los datos de salud son sensibles. Sólo se guardan si la academia los pide, y su fin es cuidar a la persona en clase o en una emergencia.</p><ul><li>La academia debe pedir una autorización previa y expresa para guardarlos.</li><li>La academia decide qué personas de su equipo tienen acceso.</li><li>Si no quieres dar un dato de salud, habla con tu academia.</li></ul>"
+    },
+    {
+      "id": "rostro",
+      "titulo": "Reconocimiento facial",
+      "html": "<p>Algunas academias lo usan para registrar la asistencia. Es voluntario: quien no quiera usarlo puede registrar su asistencia de otra forma, por ejemplo con su PIN.</p><ul><li><strong>Qué guardamos:</strong> una serie de números que describe el rostro. Para este registro no guardamos la foto ni el video de la cámara.</li><li><strong>También guardamos</strong> la autorización firmada, el nombre de quien firmó, la fecha y un historial de uso.</li><li><strong>Dónde se compara:</strong> en la tablet de la academia, que recibe esos números mientras usa esta función.</li><li><strong>Para qué:</strong> sólo para reconocer al alumno al llegar.</li><li><strong>Cómo retirarlo:</strong> pide a tu academia que borre el registro del rostro, o escríbenos a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a>. Al borrarlo se eliminan esos números; la autorización firmada y el historial de uso se conservan.</li><li>Cerrar la cuenta del alumno no borra por sí solo el registro del rostro. Si quieres las dos cosas, pídelas.</li></ul>"
+    },
+    {
+      "id": "ia",
+      "titulo": "Inteligencia artificial",
+      "html": "<p>Algunas funciones usan un servicio de inteligencia artificial de Anthropic. Se le envía lo necesario para responder:</p><ul><li>la conversación con el asistente y cifras resumidas de la academia;</li><li>en mensajes de seguimiento, el nombre del alumno o del interesado y el motivo, como faltas o pagos atrasados;</li><li>los mensajes que envían las personas interesadas en una academia y su actividad reciente, para ordenarlos y sugerir cómo atenderlos;</li><li>las facturas de gastos, evaluaciones, planos u otros documentos que la academia decide analizar;</li><li>algunos reportes que se envían a nuestro soporte.</li></ul><p>Los resultados son una ayuda y pueden tener errores. La clasificación de las personas interesadas se guarda de forma automática y la academia puede cambiarla.</p>"
+    },
+    {
+      "id": "proveedores",
+      "titulo": "Con quién compartimos datos",
+      "html": "<p>Con los proveedores que hacen falta para dar el servicio:</p><div class=\"tabla\"><table><thead><tr><th>Proveedor</th><th>Para qué</th></tr></thead><tbody><tr><td>Vercel</td><td>Alojar la plataforma y este sitio</td></tr><tr><td>Supabase</td><td>Base de datos y archivos</td></tr><tr><td>Resend</td><td>Enviar correos</td></tr><tr><td>Twilio</td><td>Avisos por WhatsApp, si se usan</td></tr><tr><td>Sentry</td><td>Registrar errores</td></tr><tr><td>Upstash</td><td>Proteger contra intentos repetidos de acceso</td></tr><tr><td>MapTiler</td><td>Mapas y búsqueda de direcciones</td></tr><tr><td>Anthropic</td><td>Funciones de inteligencia artificial</td></tr><tr><td>Yappy y PagueloFacil</td><td>Pagos, cuando se usan</td></tr><tr><td>TuFacturApp</td><td>Factura electrónica en Panamá, si la academia la activa</td></tr></tbody></table></div><p>Algunas páginas cargan letras, banderas o piezas desde servicios públicos, como Google Fonts. Al hacerlo, tu navegador les muestra tu dirección de internet.</p><p>También hay datos que salen por decisión de la academia o de la persona: WhatsApp, formularios de Facebook e Instagram, mapas y videos de Google en la página web de la academia, un sitio de cursos en línea o las herramientas de medición que la academia conecte.</p><p>Podemos entregar datos a una autoridad cuando la ley nos obligue.</p>"
+    },
+    {
+      "id": "paises",
+      "titulo": "Dónde se guardan",
+      "html": "<p>La base de datos está en Estados Unidos y varios proveedores trabajan desde otros países. Por eso los datos pueden salir del país donde está la academia.</p>"
+    },
+    {
+      "id": "tarjeta",
+      "titulo": "Pagos con tarjeta",
+      "html": "<p>Si una academia paga su suscripción con tarjeta, los datos de la tarjeta pasan por nuestros servidores hacia PagueloFacil para hacer el cobro. Guardamos la respuesta de PagueloFacil como comprobante. No hacemos cobros automáticos a la tarjeta.</p>"
+    },
+    {
+      "id": "proteccion",
+      "titulo": "Cómo los protegemos",
+      "html": "<ul><li>Conexión cifrada.</li><li>Separación entre academias.</li><li>Acceso según el rol de cada persona.</li><li>Contraseñas guardadas de forma que no se pueden leer, y cifrado adicional para las claves de servicios conectados.</li></ul><p>Nuestro equipo de soporte puede entrar a la cuenta de una academia para ayudarla o corregir una falla. Registramos cada entrada.</p><p>Las fotos de perfil y algunos archivos, como comprobantes y certificados, se abren con un enlace directo largo. Quien tenga ese enlace puede verlos.</p><p>Ningún sistema es infalible. Si un incidente afecta tus datos, avisaremos a la academia y a quien corresponda según la ley.</p>"
+    },
+    {
+      "id": "tiempo",
+      "titulo": "Cuánto tiempo los guardamos",
+      "html": "<p>Mientras la academia tenga su cuenta. No los borramos sólo porque se atrase un pago.</p><p>Al terminar, la academia decide si devolvemos o eliminamos sus datos, salvo los que la ley obligue a conservar. Lo hacemos cuando lo pide a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a>.</p><p>Al eliminar la cuenta de un alumno se conservan su ficha, contratos, evaluaciones, certificados, facturas y pagos, porque forman parte de la historia de la academia y la ley puede exigirlos.</p>"
+    },
+    {
+      "id": "derechos",
+      "titulo": "Tus derechos",
+      "html": "<p>Puedes pedir:</p><ul><li>ver tus datos y saber de dónde salieron;</li><li>corregirlos;</li><li>eliminarlos cuando corresponda;</li><li>oponerte a un uso o retirar tu autorización;</li><li>recibir una copia en un formato común.</li></ul><p>Pídelo a tu academia o a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a>. Es gratis. Podemos pedirte que confirmes tu identidad. En Panamá, la Ley 81 de 2019 da hasta 10 días hábiles para entregar la información y 5 días hábiles para corregirla. Si no recibes respuesta, puedes acudir a la Autoridad Nacional de Transparencia y Acceso a la Información (ANTAI).</p><p>Si vives en otro país, también puedes tener los derechos que te dé la ley local.</p>"
+    },
+    {
+      "id": "cookies",
+      "titulo": "Cookies y este sitio",
+      "html": "<ul><li><strong>En la plataforma</strong> usamos sólo las cookies necesarias para mantener tu sesión y tu acceso. También guardamos en tu equipo algunas preferencias y, en la tablet de asistencia, su PIN. En las páginas públicas de competencias guardamos un número que identifica tu visita y el correo que escribas.</li><li><strong>En akdemiapp.com</strong> no usamos cookies de publicidad ni de medición. Sólo recordamos, mientras la pestaña está abierta, que cerraste un aviso.</li><li>Si nos escribes por WhatsApp o correo, usamos tus datos para responderte.</li></ul>"
+    },
+    {
+      "id": "cambios",
+      "titulo": "Cambios",
+      "html": "<p>Si cambiamos esta política, publicaremos la nueva versión en esta página con su fecha.</p>"
+    }
+  ]
+}
