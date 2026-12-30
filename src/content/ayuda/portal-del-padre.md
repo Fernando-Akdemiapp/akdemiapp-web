@@ -1,12 +1,12 @@
 ---
 title: "Portal del padre"
-description: "Lo que los padres pueden ver y hacer desde su portal, incluyendo pago en línea."
+description: "Lo que los padres pueden ver y hacer desde su portal, incluyendo cómo reportar sus pagos."
 module: "Portales"
 order: 2
 date: 2026-05-01
 ---
 
-El portal del padre le da a la familia una vista completa de sus hijos en la academia, con la posibilidad de pagar en línea sin tener que llamarte ni ir en persona.
+El portal del padre le da a la familia una vista completa de sus hijos en la academia, con la posibilidad de reportar sus pagos sin tener que llamarte ni ir en persona.
 
 ## Cómo accede el padre
 
@@ -39,15 +39,15 @@ Si un padre tiene más de un hijo en la academia, ve todos desde una sola cuenta
 - Notas y comentarios del profesor (si tu academia usa evaluaciones)
 - Progreso por período
 
-## Cómo funciona el pago en línea
+## Cómo reporta el padre un pago
 
-Cuando el padre hace clic en **"Pagar ahora"**:
-1. El sistema muestra el monto del cobro y el detalle
-2. El padre elige el método: tarjeta, Yappy, o PagueloFácil (según lo que tengas configurado)
-3. Completa el pago en el portal
-4. El cobro se marca como pagado automáticamente y el padre recibe su recibo por correo
+Cuando el padre toca **"Pagar ahora"**:
+1. El portal muestra el monto del cobro y tus datos de pago (tu número de Yappy o tu cuenta de banco, según lo que tengas configurado)
+2. El padre te paga directamente a tu Yappy o a tu cuenta
+3. Sube la foto del comprobante en el portal
+4. Tú revisas el comprobante y lo apruebas; al aprobarlo, el cobro queda pagado y el padre recibe su recibo
 
-Tú ves el pago reflejado en tiempo real en tu panel financiero — sin tener que registrarlo manualmente.
+El dinero llega directo a tu cuenta: AKDEMIApp no recibe ni maneja el dinero de tus alumnos.
 
 ## Activar el portal del padre
 
