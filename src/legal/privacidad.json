@@ -1,12 +1,12 @@
 {
   "titulo": "Política de Privacidad",
   "descripcion": "Qué datos trata AKDEMIApp, para qué los usa, con quién los comparte y cómo puedes pedir verlos, corregirlos o eliminarlos.",
-  "intro": "AKDEMIApp es una plataforma de gestión para academias operada por ProcesOptimo, en la República de Panamá. Aquí te explicamos qué datos tratamos, para qué se usan y qué puedes pedir sobre los tuyos.",
+  "intro": "AKDEMIApp es una plataforma de gestión para academias de Fernando Sánchez, bajo la marca ProcesOptimo, con domicilio en Panamá. Aquí te explicamos qué datos tratamos, para qué se usan y qué puedes pedir sobre los tuyos.",
   "secciones": [
     {
       "id": "quienes",
       "titulo": "Quiénes somos",
-      "html": "<p>ProcesOptimo opera AKDEMIApp (akdemiapp.com, app.akdemiapp.com y app.akdemiapp.online). Para cualquier consulta sobre privacidad, escríbenos a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a>.</p>"
+      "html": "<p>El responsable de AKDEMIApp (akdemiapp.com, app.akdemiapp.com y app.akdemiapp.online) es Fernando Sánchez, bajo la marca ProcesOptimo, con domicilio en Panamá. Para cualquier consulta sobre privacidad, escríbenos a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a>.</p>"
     },
     {
       "id": "roles",
@@ -46,7 +46,7 @@
     {
       "id": "proveedores",
       "titulo": "Con quién compartimos datos",
-      "html": "<p>Con los proveedores que hacen falta para dar el servicio:</p><div class=\"tabla\"><table><thead><tr><th>Proveedor</th><th>Para qué</th></tr></thead><tbody><tr><td>Vercel</td><td>Alojar la plataforma y este sitio</td></tr><tr><td>Supabase</td><td>Base de datos y archivos</td></tr><tr><td>Resend</td><td>Enviar correos</td></tr><tr><td>Twilio</td><td>Avisos por WhatsApp, si se usan</td></tr><tr><td>Sentry</td><td>Registrar errores</td></tr><tr><td>Upstash</td><td>Proteger contra intentos repetidos de acceso</td></tr><tr><td>MapTiler</td><td>Mapas y búsqueda de direcciones</td></tr><tr><td>Anthropic</td><td>Funciones de inteligencia artificial</td></tr><tr><td>Yappy y PagueloFacil</td><td>Pagos, cuando se usan</td></tr><tr><td>TuFacturApp</td><td>Factura electrónica en Panamá, si la academia la activa</td></tr></tbody></table></div><p>Algunas páginas cargan letras, banderas o piezas desde servicios públicos, como Google Fonts. Al hacerlo, tu navegador les muestra tu dirección de internet.</p><p>También hay datos que salen por decisión de la academia o de la persona: WhatsApp, formularios de Facebook e Instagram, mapas y videos de Google en la página web de la academia, un sitio de cursos en línea o las herramientas de medición que la academia conecte.</p><p>Podemos entregar datos a una autoridad cuando la ley nos obligue.</p>"
+      "html": "<p>Con los proveedores que hacen falta para dar el servicio:</p><div class=\"tabla\"><table><thead><tr><th>Proveedor</th><th>Para qué</th></tr></thead><tbody><tr><td>Vercel</td><td>Alojar la plataforma y este sitio</td></tr><tr><td>Supabase</td><td>Base de datos y archivos</td></tr><tr><td>Resend</td><td>Enviar correos</td></tr><tr><td>Twilio</td><td>Avisos por WhatsApp, si se usan</td></tr><tr><td>Sentry</td><td>Registrar errores</td></tr><tr><td>Upstash</td><td>Proteger contra intentos repetidos de acceso</td></tr><tr><td>MapTiler</td><td>Mapas y búsqueda de direcciones</td></tr><tr><td>Anthropic</td><td>Funciones de inteligencia artificial</td></tr><tr><td>Paddle</td><td>Pagos con tarjeta de la suscripción de la academia</td></tr><tr><td>Yappy y PagueloFacil</td><td>Otros pagos, cuando se usan</td></tr><tr><td>TuFacturApp</td><td>Factura electrónica en Panamá, si la academia la activa</td></tr></tbody></table></div><p>Algunas páginas cargan letras, banderas o piezas desde servicios públicos, como Google Fonts. Al hacerlo, tu navegador les muestra tu dirección de internet.</p><p>También hay datos que salen por decisión de la academia o de la persona: WhatsApp, formularios de Facebook e Instagram, mapas y videos de Google en la página web de la academia, un sitio de cursos en línea o las herramientas de medición que la academia conecte.</p><p>Podemos entregar datos a una autoridad cuando la ley nos obligue.</p>"
     },
     {
       "id": "correo-google",
@@ -61,7 +61,7 @@
     {
       "id": "tarjeta",
       "titulo": "Pagos con tarjeta",
-      "html": "<p>Si una academia paga su suscripción con tarjeta, los datos de la tarjeta pasan por nuestros servidores hacia PagueloFacil para hacer el cobro. Guardamos la respuesta de PagueloFacil como comprobante. No hacemos cobros automáticos a la tarjeta.</p>"
+      "html": "<p>Los pagos con tarjeta de la suscripción de una academia los procesa Paddle.com, nuestro revendedor en línea y comerciante oficial (Merchant of Record). Paddle recibe los datos de la tarjeta y los de facturación para hacer el cobro, calcular el impuesto, emitir el comprobante y gestionar las devoluciones. Los trata según su propia <a href=\"https://www.paddle.com/legal/privacy\">política de privacidad</a>.</p><p>Nosotros no guardamos el número de la tarjeta. Paddle nos informa el plan, el monto, la fecha y el estado de cada pago para activar la suscripción. Al suscribirse con tarjeta, el plan se renueva y se cobra automáticamente en cada período, hasta que la academia lo cancele.</p>"
     },
     {
       "id": "proteccion",

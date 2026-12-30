@@ -1,12 +1,12 @@
 {
   "titulo": "Términos de Servicio",
   "descripcion": "Las condiciones para usar AKDEMIApp: planes, pagos, datos de tus alumnos, cancelación y responsabilidades.",
-  "intro": "Contrato de uso de AKDEMIApp entre ProcesOptimo, que opera la plataforma, y la academia que se suscribe. Está escrito para la persona que la contrata en nombre de su academia.",
+  "intro": "AKDEMIApp es un servicio de Fernando Sánchez, bajo la marca ProcesOptimo, con domicilio en Panamá. Nuestro proceso de pedidos lo realiza nuestro revendedor en línea Paddle.com. Paddle.com es el comerciante oficial (Merchant of Record) de todos nuestros pedidos. Paddle atiende las consultas sobre pagos y gestiona las devoluciones. Los pagos por Yappy o transferencia se hacen directamente con nosotros.",
   "secciones": [
     {
       "id": "partes",
-      "titulo": "Quiénes somos y a quién aplican",
-      "html": "<p>ProcesOptimo opera AKDEMIApp desde la República de Panamá.</p><p>Al usar la plataforma aceptas estos términos en nombre de tu academia, y declaras que puedes hacerlo. Los alumnos, las familias y los profesores la usan por invitación de su academia y también deben respetar las reglas de uso.</p>"
+      "titulo": "A quién aplican estos términos",
+      "html": "<p>Este es el contrato entre nosotros y la academia que se suscribe. Al usar la plataforma aceptas estos términos en nombre de tu academia, y declaras que puedes hacerlo. Los alumnos, las familias y los profesores la usan por invitación de su academia y también deben respetar las reglas de uso.</p>"
     },
     {
       "id": "servicio",
@@ -26,7 +26,7 @@
     {
       "id": "pagos",
       "titulo": "Precios y pagos",
-      "html": "<ul><li>Los precios están en dólares de Estados Unidos, salvo que se indique otra moneda. Al pagar puede sumarse el impuesto que corresponda.</li><li>Los planes se pagan por adelantado, por mes o por año.</li><li>No hacemos cobros automáticos a tu tarjeta: tú haces cada renovación.</li><li>Los pagos por transferencia o Yappy se revisan antes de activarse.</li><li>Un cambio de precio no afecta el período que ya pagaste.</li></ul>"
+      "html": "<p>Los precios están en dólares estadounidenses, salvo que se indique otra moneda. A cada plan se le suma una tarifa de servicio y gestión internacional, que se muestra en la página de precios y antes de pagar. Según tu país, al pagar puede sumarse el impuesto que corresponda.</p><p>Los planes se pagan por adelantado, de forma mensual o anual. Al suscribirte con tarjeta, tu plan se renueva automáticamente y se cobra al inicio de cada período, hasta que lo canceles. Los pagos por transferencia o Yappy se revisan antes de activar el plan y no se renuevan solos.</p><p>Si cambiamos un precio, el cambio no afecta el período que ya pagaste, y te avisamos antes de tu siguiente cobro.</p>"
     },
     {
       "id": "atraso",
@@ -36,12 +36,12 @@
     {
       "id": "cancelar",
       "titulo": "Cancelación",
-      "html": "<p>No hay permanencia mínima. Puedes cancelar cuando quieras escribiendo a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a>.</p><p>Los reembolsos se explican en la <a href=\"/reembolsos\">Política de Reembolsos</a>.</p>"
+      "html": "<p>No hay permanencia mínima. Puedes cancelar en cualquier momento escribiendo a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a>. Al cancelar no se te vuelve a cobrar, y sigues usando AKDEMIApp hasta que termina el período que ya pagaste. Los reembolsos se rigen por nuestra <a href=\"/reembolsos\">Política de reembolso</a>.</p>"
     },
     {
       "id": "datos",
       "titulo": "Los datos de tu academia",
-      "html": "<p>Los datos que registras son tuyos o de tus alumnos, familias y personal. Tu academia es la responsable de esos datos; ProcesOptimo es el encargado y los trata por cuenta de ella, como explica la <a href=\"/privacidad\">Política de Privacidad</a>.</p><p>Como tu academia decide qué datos pide, te corresponde:</p><ul><li>informar a alumnos y familias, y tener su autorización;</li><li>tener la autorización de la madre, el padre o el representante de cada menor;</li><li>pedir una autorización previa y expresa para los datos de salud, y pedir sólo los que necesites;</li><li>usar el reconocimiento facial sólo con la autorización firmada y ofrecer siempre otra forma de registrar la asistencia;</li><li>atender los pedidos de ver, corregir o eliminar datos.</li></ul>"
+      "html": "<p>Los datos que registras son tuyos o de tus alumnos, familias y personal. Tu academia es la responsable de esos datos; nosotros somos el encargado y los tratamos por cuenta de ella, como explica la <a href=\"/privacidad\">Política de Privacidad</a>.</p><p>Como tu academia decide qué datos pide, te corresponde:</p><ul><li>informar a alumnos y familias, y tener su autorización;</li><li>tener la autorización de la madre, el padre o el representante de cada menor;</li><li>pedir una autorización previa y expresa para los datos de salud, y pedir sólo los que necesites;</li><li>usar el reconocimiento facial sólo con la autorización firmada y ofrecer siempre otra forma de registrar la asistencia;</li><li>atender los pedidos de ver, corregir o eliminar datos.</li></ul>"
     },
     {
       "id": "encargo",

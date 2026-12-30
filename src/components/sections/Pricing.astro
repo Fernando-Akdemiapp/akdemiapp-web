@@ -10,6 +10,7 @@ interface Plan {
   monthlyPrice: string; monthlyUnit: string;
   yearlyPrice: string; yearlyUnit: string;
   monthlyNote: string; yearlyNote: string;
+  monthlyFee?: string; yearlyFee?: string;
   cardExtra: string;
   popularBadge: string | null;
   topBadge: PlanTopBadge | null;
@@ -105,6 +106,7 @@ const plans: Plan[] = [
     monthlyPrice: '$39', monthlyUnit: '/mes',
     yearlyPrice: '$32', yearlyUnit: '/mes',
     monthlyNote: ' ', yearlyNote: '$390/año — ahorras $78',
+    monthlyFee: '$3.50 al mes', yearlyFee: '$35 al año',
     cardExtra: 'border-gray-200',
     popularBadge: null, topBadge: null,
     brandingBg: 'bg-[#f8faff]', brandingBorder: 'border-gray-200',
@@ -119,6 +121,7 @@ const plans: Plan[] = [
     monthlyPrice: '$59', monthlyUnit: '/mes',
     yearlyPrice: '$49', yearlyUnit: '/mes',
     monthlyNote: ' ', yearlyNote: '$590/año — ahorras $118',
+    monthlyFee: '$5.00 al mes', yearlyFee: '$50 al año',
     cardExtra: 'border-[#155D88] shadow-[0_0_0_1px_#155D88,0_12px_40px_rgba(21,93,136,0.15)]',
     popularBadge: '⭐ Más Popular', topBadge: null,
     brandingBg: 'bg-[#EFF8FF]', brandingBorder: 'border-[#B9E0FB]',
@@ -133,6 +136,7 @@ const plans: Plan[] = [
     monthlyPrice: '$89', monthlyUnit: '/mes',
     yearlyPrice: '$74', yearlyUnit: '/mes',
     monthlyNote: ' ', yearlyNote: '$890/año — ahorras $178',
+    monthlyFee: '$7.20 al mes', yearlyFee: '$72 al año',
     cardExtra: 'border-gray-200',
     popularBadge: null,
     topBadge: { text: '✓ 14 días gratis', classes: 'absolute -top-3 left-1/2 -translate-x-1/2 bg-[#f0fdf4] text-[#15803d] border border-[#bbf7d0] text-[11px] font-bold px-4 py-1 rounded-full whitespace-nowrap' },
@@ -176,7 +180,7 @@ const plans: Plan[] = [
         <button id="btn-yearly" onclick="setPricingYearly()"
           class="px-5 py-2 rounded-lg border-[1.5px] text-[13px] font-semibold transition-all duration-150 bg-white text-gray-500 border-gray-200">
           Anual
-          <span class="ml-1.5 bg-[#dcfce7] text-[#15803d] px-2 py-0.5 rounded-full text-[10px] font-bold">Ahorra 20%</span>
+          <span class="ml-1.5 bg-[#dcfce7] text-[#15803d] px-2 py-0.5 rounded-full text-[10px] font-bold">2 meses gratis</span>
         </button>
       </div>
     </div>
@@ -200,12 +204,16 @@ const plans: Plan[] = [
             <span class="text-[40px] font-extrabold text-[#101828] tracking-tight leading-none">{plan.monthlyPrice}</span>
             {plan.monthlyUnit && <span class="text-[13px] text-gray-400">{plan.monthlyUnit}</span>}
           </div>
-          <p class="text-[11px] text-gray-400 mb-4 min-h-[16px] pricing-monthly">{plan.monthlyNote}</p>
+          <p class="text-[11px] text-gray-400 mb-1 min-h-[16px] pricing-monthly">{plan.monthlyNote}</p>
           <div class="pricing-yearly hidden">
             <span class="text-[40px] font-extrabold text-[#101828] tracking-tight leading-none">{plan.yearlyPrice}</span>
             {plan.yearlyUnit && <span class="text-[13px] text-gray-400">{plan.yearlyUnit}</span>}
           </div>
-          <p class="text-[11px] text-gray-400 mb-4 min-h-[16px] pricing-yearly hidden">{plan.yearlyNote}</p>
+          <p class="text-[11px] text-gray-400 mb-1 min-h-[16px] pricing-yearly hidden">{plan.yearlyNote}</p>
+          <div class="text-[11px] text-gray-500 leading-snug mb-4 lg:min-h-[31px]">
+            {plan.monthlyFee && <p class="pricing-monthly">Nota: tarifa de servicio de gestión internacional: {plan.monthlyFee}</p>}
+            {plan.yearlyFee && <p class="pricing-yearly hidden">Nota: tarifa de servicio de gestión internacional: {plan.yearlyFee}</p>}
+          </div>
 
           <!-- Branding badge -->
           <div class={`flex items-start gap-2 p-3 rounded-xl border ${plan.brandingBg} ${plan.brandingBorder} mb-4`}>
@@ -283,6 +291,10 @@ const plans: Plan[] = [
         </div>
       ))}
     </div>
+
+    <p class="text-[13px] text-gray-500 leading-relaxed max-w-4xl mx-auto text-center mb-8">
+      Precios en dólares estadounidenses. La tarifa de servicio y gestión internacional se cobra junto con tu plan en cada período. Según tu país, al pagar puede sumarse el impuesto que corresponda. Garantía de 14 días: si no quedas conforme, te devolvemos tu dinero. Ver la <a href="/reembolsos" class="text-[#155D88] font-semibold underline underline-offset-2">Política de reembolso</a>.
+    </p>
 
     <!-- Enterprise -->
     <div class="bg-gradient-to-br from-[#101828] to-[#1a2a3a] rounded-2xl p-9 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 mb-6">
