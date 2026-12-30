@@ -1,0 +1,51 @@
+{
+  "titulo": "Política de Reembolsos",
+  "descripcion": "Cuándo y cómo puedes pedir el reembolso de tu plan de AKDEMIApp.",
+  "secciones": [
+    {
+      "id": "prueba",
+      "titulo": "Prueba gratis",
+      "html": "<p>Puedes probar AKDEMIApp durante 14 días sin tarjeta y sin pagar. Úsalos para comprobar que es lo que tu academia necesita.</p>"
+    },
+    {
+      "id": "primera-compra",
+      "titulo": "Primera compra",
+      "html": "<p>Si es la primera vez que tu academia contrata un plan de pago, mensual o anual, puedes pedir el reembolso completo dentro de los 14 días siguientes al pago.</p>"
+    },
+    {
+      "id": "renovaciones",
+      "titulo": "Renovaciones",
+      "html": "<p>Las renovaciones no son reembolsables. No hacemos cobros automáticos a tu tarjeta: tú decides cada renovación.</p>"
+    },
+    {
+      "id": "despues",
+      "titulo": "Si cancelas después de los 14 días",
+      "html": "<p>Puedes seguir usando tu plan hasta que termine el período pagado. No devolvemos los días o meses que no uses, tampoco en planes anuales.</p>"
+    },
+    {
+      "id": "siempre",
+      "titulo": "Cuándo devolvemos siempre",
+      "html": "<ul><li>Si pagaste dos veces por error, devolvemos el pago repetido.</li><li>Si se te cobró de más, devolvemos la diferencia.</li><li>Si cerramos el servicio o tu cuenta sin que hayas incumplido los términos, devolvemos la parte del período que no usaste.</li></ul>"
+    },
+    {
+      "id": "no-reembolsable",
+      "titulo": "Qué no es reembolsable",
+      "html": "<p>Los extras ya usados y los servicios ya realizados, como una configuración o una migración de datos.</p>"
+    },
+    {
+      "id": "como",
+      "titulo": "Cómo pedirlo",
+      "html": "<p>Escribe a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a> desde el correo de tu cuenta, con el nombre de tu academia, la fecha y el comprobante del pago. Respondemos en un máximo de 5 días hábiles. Si se aprueba, enviamos el dinero en un máximo de 10 días hábiles, por el mismo medio de pago cuando sea posible. Tu banco puede tardar unos días más en mostrarlo. Al reembolsar, el plan de pago se cancela.</p>"
+    },
+    {
+      "id": "alumnos",
+      "titulo": "Pagos de alumnos y familias",
+      "html": "<p>Esta política es para las academias que pagan AKDEMIApp. Los reembolsos de clases, mensualidades o eventos los decide cada academia.</p>"
+    },
+    {
+      "id": "derechos",
+      "titulo": "Tus derechos",
+      "html": "<p>Esta política no limita los derechos que te dé la ley.</p>"
+    }
+  ]
+}

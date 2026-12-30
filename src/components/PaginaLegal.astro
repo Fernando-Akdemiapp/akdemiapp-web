@@ -1,11 +1,11 @@
 ---
-// Páginas legales: el texto vive en src/legal/*.json y las dos se dibujan igual.
+// Páginas legales: el texto vive en src/legal/*.json y todas se dibujan igual.
 import Layout from "../layouts/Layout.astro";
 import Navbar from "./layout/Navbar.astro";
 import Footer from "./layout/Footer.astro";
 
 interface Seccion { id: string; titulo: string; html: string }
-interface Props { doc: { titulo: string; descripcion: string; intro: string; secciones: Seccion[] }; fecha: string }
+interface Props { doc: { titulo: string; descripcion: string; intro?: string; secciones: Seccion[] }; fecha: string }
 const { doc, fecha } = Astro.props;
 ---
 
@@ -14,7 +14,7 @@ const { doc, fecha } = Astro.props;
   <main class="legal">
     <h1>{doc.titulo}</h1>
     <p class="fecha">Última actualización: {fecha}</p>
-    <p class="intro">{doc.intro}</p>
+    {doc.intro && <p class="intro">{doc.intro}</p>}
     <nav class="indice" aria-label="Contenido">
       <strong>Contenido</strong>
       <ol>{doc.secciones.map((s) => <li><a href={`#${s.id}`}>{s.titulo}</a></li>)}</ol>

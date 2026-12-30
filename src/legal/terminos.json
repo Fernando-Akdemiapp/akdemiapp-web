@@ -36,7 +36,7 @@
     {
       "id": "cancelar",
       "titulo": "Cancelación",
-      "html": "<p>No hay permanencia mínima. Puedes cancelar cuando quieras escribiendo a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a>.</p>"
+      "html": "<p>No hay permanencia mínima. Puedes cancelar cuando quieras escribiendo a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a>.</p><p>Los reembolsos se explican en la <a href=\"/reembolsos\">Política de Reembolsos</a>.</p>"
     },
     {
       "id": "datos",
