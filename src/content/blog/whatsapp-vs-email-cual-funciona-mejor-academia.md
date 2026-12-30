@@ -2,7 +2,7 @@
 title: "WhatsApp vs Email: ¿Cuál funciona mejor para tu academia?"
 description: "Analizamos cuándo usar WhatsApp y cuándo usar email para comunicarte con los padres y alumnos de tu academia."
 date: 2026-04-25
-author: "Fernando Sánchez"
+author: "Fernando Sanchez"
 category: "Comunicaciones"
 ---
 

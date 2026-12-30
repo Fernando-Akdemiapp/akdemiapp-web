@@ -2,7 +2,7 @@
 title: "Excel vs Software: ¿Qué necesita realmente tu academia?"
 description: "Analizamos cuándo Excel es suficiente y cuándo necesitas un sistema profesional para gestionar tu academia."
 date: 2026-05-10
-author: "Fernando Sánchez"
+author: "Fernando Sanchez"
 category: "Gestión"
 ---
 

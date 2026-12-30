@@ -2,7 +2,7 @@
 title: "Cómo manejar los abonos parciales sin perder el control"
 description: "Cuando un padre paga la mitad y promete el resto después, empieza el caos. Aprende a gestionar abonos sin perder dinero ni la cuenta."
 date: 2026-04-20
-author: "Fernando Sánchez"
+author: "Fernando Sanchez"
 category: "Finanzas"
 ---
 

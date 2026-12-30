@@ -2,7 +2,7 @@
 title: "Cómo fijar el precio correcto de tu mensualidad"
 description: "Cobrar muy poco te quiebra, cobrar mucho te vacía. Aprende a encontrar el precio justo para tu academia según tu mercado y tu valor."
 date: 2026-04-22
-author: "Fernando Sánchez"
+author: "Fernando Sanchez"
 category: "Finanzas"
 ---
 

@@ -2,7 +2,7 @@
 title: "Cómo reducir la morosidad en tu academia sin perder alumnos"
 description: "5 estrategias probadas para cobrar mensualidades a tiempo sin dañar la relación con tus alumnos y sus familias."
 date: 2026-05-15
-author: "Fernando Sánchez"
+author: "Fernando Sanchez"
 category: "Finanzas"
 ---
 

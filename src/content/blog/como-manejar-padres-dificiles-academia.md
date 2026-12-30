@@ -2,7 +2,7 @@
 title: "Cómo manejar padres difíciles en tu academia"
 description: "Padres que pagan tarde, exigen descuentos, critican al profesor o quieren trato especial. Guía práctica para manejarlos sin perder la cordura."
 date: 2026-04-08
-author: "Fernando Sánchez"
+author: "Fernando Sanchez"
 category: "Comunicaciones"
 ---
 

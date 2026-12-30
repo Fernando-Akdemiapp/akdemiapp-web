@@ -2,7 +2,7 @@
 title: "Cómo elegir el mejor software para tu academia"
 description: "Guía completa para evaluar y elegir un sistema de gestión que realmente se adapte a las necesidades de tu academia."
 date: 2026-05-03
-author: "Fernando Sánchez"
+author: "Fernando Sanchez"
 category: "Gestión"
 ---
 

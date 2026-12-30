@@ -2,7 +2,7 @@
 title: "Cómo conseguir alumnos nuevos con redes sociales"
 description: "No necesitas ser experto en marketing. Estas estrategias simples de redes sociales te ayudarán a atraer más alumnos a tu academia."
 date: 2026-04-05
-author: "Fernando Sánchez"
+author: "Fernando Sanchez"
 category: "Marketing"
 ---
 

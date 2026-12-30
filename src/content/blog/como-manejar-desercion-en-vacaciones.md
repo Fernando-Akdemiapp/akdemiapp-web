@@ -2,7 +2,7 @@
 title: "Cómo manejar la deserción en vacaciones sin perder alumnos"
 description: "Las vacaciones son la temporada donde más alumnos pierden las academias. Aquí te enseñamos cómo evitarlo."
 date: 2026-05-08
-author: "Fernando Sánchez"
+author: "Fernando Sanchez"
 category: "Retención"
 ---
 

@@ -2,7 +2,7 @@
 title: "Cómo crear un reglamento que los padres realmente respeten"
 description: "Un buen reglamento evita el 90% de los conflictos en tu academia. Aprende qué incluir y cómo hacer que se cumpla."
 date: 2026-04-15
-author: "Fernando Sánchez"
+author: "Fernando Sanchez"
 category: "Gestión"
 ---
 

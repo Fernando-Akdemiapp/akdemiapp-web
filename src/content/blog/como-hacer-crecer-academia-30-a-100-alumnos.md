@@ -2,7 +2,7 @@
 title: "Cómo hacer crecer tu academia de 30 a 100 alumnos"
 description: "Una guía práctica con las estrategias que usan las academias que más crecen en Latinoamérica para triplicar su matrícula."
 date: 2026-05-14
-author: "Fernando Sánchez"
+author: "Fernando Sanchez"
 category: "Crecimiento"
 ---
 

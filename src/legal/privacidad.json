@@ -1,12 +1,12 @@
 {
   "titulo": "Política de Privacidad",
   "descripcion": "Qué datos trata AKDEMIApp, para qué los usa, con quién los comparte y cómo puedes pedir verlos, corregirlos o eliminarlos.",
-  "intro": "AKDEMIApp es una plataforma de gestión para academias de Fernando Sánchez, bajo la marca ProcesOptimo, con domicilio en Panamá. Aquí te explicamos qué datos tratamos, para qué se usan y qué puedes pedir sobre los tuyos.",
+  "intro": "AKDEMIApp es una plataforma de gestión para academias de Fernando Sanchez, bajo la marca ProcesOptimo, con domicilio en Panamá. Aquí te explicamos qué datos tratamos, para qué se usan y qué puedes pedir sobre los tuyos.",
   "secciones": [
     {
       "id": "quienes",
       "titulo": "Quiénes somos",
-      "html": "<p>El responsable de AKDEMIApp (akdemiapp.com, app.akdemiapp.com y app.akdemiapp.online) es Fernando Sánchez, bajo la marca ProcesOptimo, con domicilio en Panamá. Para cualquier consulta sobre privacidad, escríbenos a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a>.</p>"
+      "html": "<p>El responsable de AKDEMIApp (akdemiapp.com, app.akdemiapp.com y app.akdemiapp.online) es Fernando Sanchez, bajo la marca ProcesOptimo, con domicilio en Panamá. Para cualquier consulta sobre privacidad, escríbenos a <a href=\"mailto:soporte@akdemiapp.online\">soporte@akdemiapp.online</a>.</p>"
     },
     {
       "id": "roles",

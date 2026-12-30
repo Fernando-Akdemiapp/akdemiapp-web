@@ -2,7 +2,7 @@
 title: "Cómo tomar asistencia sin perder tiempo de clase"
 description: "La asistencia es importante pero no debería comerse 10 minutos de cada clase. Métodos rápidos para registrarla sin interrumpir."
 date: 2026-04-18
-author: "Fernando Sánchez"
+author: "Fernando Sanchez"
 category: "Gestión"
 ---
 

@@ -2,7 +2,7 @@
 title: "Qué hacer cuando tu mejor profesor se va"
 description: "Perder a tu profesor estrella se siente como perder la mitad de tu academia. Pero no tiene que ser así si te preparas."
 date: 2026-04-12
-author: "Fernando Sánchez"
+author: "Fernando Sanchez"
 category: "Gestión"
 ---
 

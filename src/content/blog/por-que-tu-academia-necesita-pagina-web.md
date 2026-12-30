@@ -2,7 +2,7 @@
 title: "Por qué tu academia necesita una página web en 2026"
 description: "Si tu academia no tiene página web, estás perdiendo alumnos todos los días. Te explicamos por qué y cómo solucionarlo en minutos."
 date: 2026-05-12
-author: "Fernando Sánchez"
+author: "Fernando Sanchez"
 category: "Marketing"
 ---
 

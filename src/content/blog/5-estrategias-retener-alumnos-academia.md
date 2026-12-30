@@ -2,7 +2,7 @@
 title: "5 estrategias para retener alumnos en tu academia todo el año"
 description: "La deserción es el enemigo silencioso de toda academia. Aprende a detectarla a tiempo y mantener a tus alumnos comprometidos."
 date: 2026-05-05
-author: "Fernando Sánchez"
+author: "Fernando Sanchez"
 category: "Retención"
 ---
 

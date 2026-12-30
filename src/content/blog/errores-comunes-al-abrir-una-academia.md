@@ -2,7 +2,7 @@
 title: "7 errores comunes al abrir una academia (y cómo evitarlos)"
 description: "Después de conversar con más de 600 dueños de academia, estos son los errores que vemos una y otra vez."
 date: 2026-04-28
-author: "Fernando Sánchez"
+author: "Fernando Sanchez"
 category: "Gestión"
 ---
 
